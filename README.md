@@ -428,6 +428,9 @@ of business questions.
 
 ### Page 1 --- Telecom Customer Churn: Executive Overview
 
+<img width="1516" height="852" alt="executive_overview" src="https://github.com/user-attachments/assets/b5f8ac28-d23d-4e46-b856-898e9fe59672" />
+
+
 **Subtitle:** Key Metrics, Retention Performance & Churn Drivers
 
 **Purpose:** Present the overall customer base, churn performance, and
@@ -455,6 +458,9 @@ key segment-level differences in a concise executive view.
 Senior Citizen.
 
 ### Page 2 --- Customer Behaviour & Churn Analysis
+
+<img width="1512" height="851" alt="customer_behaviour_analysis" src="https://github.com/user-attachments/assets/d5950c1f-932f-483b-bc2a-80c1b3d436ab" />
+
 
 **Subtitle:** Customer Demographics, Contract Preferences & Retention
 Patterns
@@ -485,6 +491,9 @@ to churn.
 Citizen.
 
 ### Page 3 --- Revenue & Service Analysis
+
+<img width="1513" height="846" alt="revenue_service_analysis" src="https://github.com/user-attachments/assets/0ff549d9-c615-40fc-87e1-8d9e2b45fcbb" />
+
 
 **Subtitle:** Customer Billing, Service Adoption & Revenue Exposure
 
