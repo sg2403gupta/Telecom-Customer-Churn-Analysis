@@ -896,4 +896,4 @@ Aspiring Data Analyst
 
 ## If you found this project useful
 
-Consider giving this repository a **star**!
+Consider giving this repository a **star**! ⭐
