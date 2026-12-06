@@ -881,3 +881,19 @@ evaluate interventions, and quantify actual business impact.
 **Reporting tool:** Microsoft Power BI\
 **Data preparation and validation:** Microsoft SQL Server\
 **Currency:** USD (`$`)
+
+## Author
+
+**Shubham Gupta**
+
+Aspiring Data Analyst
+
+### Skills
+
+**SQL | Excel | Power BI | Power Query | DAX | Python**
+
+---
+
+## If you found this project useful
+
+Consider giving this repository a **star**!
